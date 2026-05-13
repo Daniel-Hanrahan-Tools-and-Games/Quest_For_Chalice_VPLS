@@ -16,6 +16,16 @@ To get to source code after you loaded the game you press escape key.
 This is not a one to one port.
 
 
+<h3>Turbowarp repositories</h3>
+
+<a href="https://github.com/Daniel-Hanrahan-Tools-and-Games/scratch-desktop-app">Desktop App</a>
+
+<a href="https://github.com/Daniel-Hanrahan-Tools-and-Games/scratch-gui">GUI</a>
+
+<a href="https://github.com/Daniel-Hanrahan-Tools-and-Games/scratch-vm">Process Virtual Machine</a>
+
+<a href="https://github.com/Daniel-Hanrahan-Tools-and-Games/scratch-blocks">Turbowarp Blocks</a>
+
 <h3>Both of these links take you to Quest_For_Chalice</h3>
 
 <a href="https://github.com/Daniel-Hanrahan-Tools-and-Games/Quest_For_Chalice">Quest_For_Chalice Repository Page</a>
